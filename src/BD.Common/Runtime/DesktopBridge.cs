@@ -7,8 +7,7 @@ public abstract class DesktopBridge
     /// <summary>
     /// 指示当前应用程序是否正在通过 Desktop Bridge 运行在 UWP 上。
     /// <para></para>
-    /// 与 <see cref="OperatingSystem2.IsRunningAsUwp"/> 不同，<see cref="OperatingSystem2.IsRunningAsUwp"/> 通过判断进程含有包标识返回 <see cref="bool"/>，从 Windows 10 版本 2004 开始，可以通过生成稀疏包并将其注册到应用，向未打包到 MSIX 包中的桌面应用授予包标识符。
-    /// <para>https://docs.microsoft.com/zh-cn/windows/apps/desktop/modernize/grant-identity-to-nonpackaged-apps</para>
+    /// 本工具为纯 Win32 桌面应用，不使用 MSIX/UWP 打包，也不存在 UWP 激活路径，因此恒为 <see langword="false"/>。
     /// </summary>
-    public static bool IsRunningAsUwp { get; protected set; }
+    public static bool IsRunningAsUwp => false;
 }

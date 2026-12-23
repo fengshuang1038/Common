@@ -6,7 +6,7 @@ namespace Microsoft.Maui.Storage
 {
 	partial class FilePickerImplementation : IFilePicker
 	{
-		Task<IEnumerable<FileResult>> PlatformPickAsync(PickOptions options, bool allowMultiple = false)
+		Task<IEnumerable<FileResult>> PlatformPickAsync(PickOptions? options, bool allowMultiple = false)
 			=> throw new NotImplementedInReferenceAssemblyException();
 	}
 

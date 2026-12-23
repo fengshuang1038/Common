@@ -7,7 +7,7 @@ namespace Microsoft.Maui.ApplicationModel.Communication
 		public bool IsComposeSupported =>
 			throw ExceptionUtils.NotSupportedOrImplementedException;
 
-		Task PlatformComposeAsync(EmailMessage message) =>
+		Task PlatformComposeAsync(EmailMessage? message) =>
 			throw ExceptionUtils.NotSupportedOrImplementedException;
 	}
 }
